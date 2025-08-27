@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pyd
+*.pyo
+*.pdb
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.manifest
+*.spec
+
+# Cache
+.cache/
+cache/
+*.sqlite3
+
+# Logs
+*.log
+
+# dotenv
+.env
+.env.*
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Mac OS
+.DS_Store
+# Windows
+Thumbs.db
+desktop.ini
+
+# Test coverage
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# Misc
+*.bak
+*.tmp
+
+# Static/Generated files (if any)
+static/cache/
